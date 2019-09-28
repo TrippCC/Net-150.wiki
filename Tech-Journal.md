@@ -1,3 +1,72 @@
-Class Lab 1-1
-asa
+# Class Lab 1-1
+## Setting up a windows 10 VM
+### How to change VM adapter from NAT to Bridged
+On the top of your VMware Workstation Window, there is a tab titled “VM”
+Click “VM” and go to “Settings”
+Select the Network Adapter setting and change the network connection from NAT to Bridged.
+### How to turn off Windows Firewall
+Go to the search bar of your vm and search for Windows Firewall. On the left of the firewall options window there should be an option to Turn Windows Firewall On or Off
+Select OFF for both Private and Public Network Settings. 
+### Part 1
+ipconfig - command to find the IPv4 Address, Subnet Mask, and Default Gateway.
+##
+ipconfig /all - command to find the Physical Address and DNS Servers.
+##
+ping - command to test your connection to another device.
+### Part 2
+tracert - command that reports how each router between your work station an the ip address you give it
+nslookup - command reports the domain name
+# Class Lab 2-1
+### Assign IP to eth0 (wired) on Raspberry Pi
+Right click on wifi symbol in top right corner of the screen
+go to network preferences
+select eth0 from the drop down menu
+enter IP address
+ip addr - command that reports the wlan eth0 IP addresses
+# Class lab 2-2
+### Finding the Source and Destination MAC addresses
+Click on the pack you are interested in 
+The MAC address can be found in the white back below the list of packages
+#Class Lab 3-1
+### How to open an Admin Command Prompt
+Press the windows button
+type "cmd"
+right click on the cmd icon and press "run as admin"
+netsh interface ip delete arpcache - command will delete any saved ARP results
+#Class Lab 4-1
+## Packet Tracer Tips
+### How to make copies of an item fast
+hold ctrl while selecting the item place the item while still holding ctrl and when you place the item another should be able to be placed.
+### Trouble shooting connectivity
+if you find that your devices are not connecting to each other, make sure you are using the right cables and that the ports are turned on.
+if you want to see the configuration for each device you can hover your mouse of the device.
+# Class Lab 4-2 
+## Tips for Packet Tracer
+arp -a - command reports the arp table
+## Show MAC address table
+Click on the switch and the select CLI. This is the Command Line Interface. You need to get to the root CLI prompt which looks like Switch#
+If the prompt looks like: Switch>, then type enable to enter admin mode
+If the prompt looks like  Switch (config)# type exit to get back to the basic mode for admin
+Then type show mac-address-table
+# Class Lab 4-3
+### Traffic analysis in Packet Tracer
+Go into "Simulation Mode" in Packet Tracer (stopwatch on lower right)
+From Laptop - open up "Web Browser" on Laptop Desktop
+Enter the IP address of server and hit "go"
+Use Capture/Forward to send to packets hop-by-hop
+Continue until you see HTTP Packets in the Simulation Panel
+Review Packet Details of a HTTP Packet in the Simulation Panel
+### Saving router config
+Go back to Real-Time mode (clock)
+From Router: Config Tab: Save NVRAM
+From Router: Got to "Physical Tab" and use power button to turn off router. 
+Power back on by clicking the button again
+Use Fast Forward button to get links back
+Check router to make sure Interface IP's are still there
+# Class Lab 5-1
+### Troubleshooting device connectivity
+make sure the ports of the device are on and the cables you are using are correct(use straight-through for like devices and cross-over cable for non like devices
+
+
+
 
