@@ -66,16 +66,47 @@ Check router to make sure Interface IP's are still there
 # Class Lab 5-1
 ### Troubleshooting device connectivity
 make sure the ports of the device are on and the cables you are using are correct(use straight-through for like devices and cross-over cable for non like devices
-#Class Lab 6-2
+# Class Lab 6-2
 ### Configuring interfaces and Assigning IP's
 2^x = # of subnets
 IP address need to be unique to each device.
-#Class Lab 9-1
+# Class Lab 9-1
 ### Configuring Static Routes w/ Console
 "Routes" tell routers how to reach other networks.  They don't need to include a lot of information - just the network address, subnet mask, and which of it's interfaces to send out of.
 1. to configure a static route you need to go to the router
 2. Click CLI, type "enable", and then "config terminal"
 3. Ip route 192.168.30.0 (Network Address) 255.255.255.0 (Subnet Mask) 10.10.20.2 (Next Hop)
+# Class Lab 10-1
+### Configuring RIPv2 on packet tracer
+
+1.Go to CLI on desired router
+
+2.From "config" mode type:
+                 1.router rip
+
+3.This will now put you in "router config mode"
+
+4.Then specify the version with:
+
+                 1.version 2
+
+5.And then specify the networks directly connected to Router 2
+
+                 1.network 192.168.30.0
+
+                 2.network 10.10.20.0
+# Class Lab 11-1
+### Configuring VLAN's on a Switch
+For VLAN's to be configured they need a specific number, other than 1, and a name
+In packet tracer:
+1. Go to your desired switch>config>VLAN database
+2. Give your new VLAN a number and a name
+3. Click add
+4. Configure which FastEthernet ports are going to be part of which VLAN (aka engineering will be on port 1) 
+5. If you plan to connect switches, then configure a GigabitEthernet
+6. Change it to trunk and add the desired VLANs that you want to be able to communicate through it.
+7. Repeat steps 1-3 for all switches in the network
+
 
 
 
