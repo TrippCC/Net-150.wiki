@@ -66,6 +66,19 @@ Check router to make sure Interface IP's are still there
 # Class Lab 5-1
 ### Troubleshooting device connectivity
 make sure the ports of the device are on and the cables you are using are correct(use straight-through for like devices and cross-over cable for non like devices
+#Class Lab 6-2
+### Configuring interfaces and Assigning IP's
+2^x = # of subnets
+IP address need to be unique to each device.
+#Class Lab 9-1
+### Configuring Static Routes w/ Console
+"Routes" tell routers how to reach other networks.  They don't need to include a lot of information - just the network address, subnet mask, and which of it's interfaces to send out of.
+1. to configure a static route you need to go to the router
+2. Click CLI, type "enable", and then "config terminal"
+3. Ip route 192.168.30.0 (Network Address) 255.255.255.0 (Subnet Mask) 10.10.20.2 (Next Hop)
+
+
+
 
 
 
